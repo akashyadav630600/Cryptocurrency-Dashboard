@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Market Update: Bitcoin dips 3%",
+    "url": "https://www.coindesk.com/",
+    "summary": "Bitcoin aaj 3% down hai \u2014 short summary.",
+    "published_at": "2025-09-05",
+    "author": "News Team"
+  },
+  {
+    "id": 2,
+    "title": "Ethereum roadmap progress",
+    "url": "https://www.cointelegraph.com/",
+    "summary": "Ethereum development updates ka summary.",
+    "published_at": "2025-09-02",
+    "author": "Dev Blog"
+  }
+]

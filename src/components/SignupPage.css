@@ -1,0 +1,16 @@
+.container h2{
+    margin-bottom:8px
+}
+.btn{background:linear-gradient(135deg,#7c3aed,#6d28d9)
+    ;border:none;
+    color:#fff;
+    padding:8px 12px;
+    border-radius:8px
+}
+ input
+ {
+    padding:10px;
+    border-radius:8px;
+    border:1px solid rgba(255,255,255,0.06);
+    background:transparent;color:#fff
+}
